@@ -1,0 +1,21 @@
+{
+  // Use Prettier for formatting
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": false,
+
+  // Ensure JS uses Prettier
+  "[javascript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+
+  // ESLint v9 (flat config) integration
+  "eslint.useFlatConfig": true,
+  "eslint.validate": ["javascript"],
+
+  // Run ESLint auto-fixes on save (includes prettier via "prettier/prettier" rule)
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "never",
+    "source.organizeImports": "never"
+  },
+
+  // Avoid conflicts with the built-in JS formatter
+  "javascript.format.enable": false
+}
